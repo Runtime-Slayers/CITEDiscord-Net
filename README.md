@@ -82,6 +82,25 @@ Raw CITE-seq ──▶ QC & Filtering ──▶ Pearson Residuals + CLR Normalis
 
 ```bash
 # Clone the repository
+
+<!-- STANDARDS_BADGES_START -->
+[![CI](https://github.com/Runtime-Slayers/CITEDiscord-Net/actions/workflows/ci.yml/badge.svg)](https://github.com/Runtime-Slayers/CITEDiscord-Net/actions/workflows/ci.yml)
+[![CodeQL](https://github.com/Runtime-Slayers/CITEDiscord-Net/actions/workflows/codeql.yml/badge.svg)](https://github.com/Runtime-Slayers/CITEDiscord-Net/actions/workflows/codeql.yml)
+[![OpenSSF Scorecard](https://api.scorecard.dev/projects/github.com/Runtime-Slayers/CITEDiscord-Net/badge)](https://scorecard.dev/viewer/?uri=github.com/Runtime-Slayers/CITEDiscord-Net)
+[![fair-software.eu (3/5)](https://img.shields.io/badge/fair--software.eu-%E2%97%8F%20%20%E2%97%8F%20%20%E2%97%8B%20%20%E2%97%8F%20%20%E2%97%8B-yellow)](https://fair-software.eu)
+[![REUSE status](https://api.reuse.software/badge/github.com/Runtime-Slayers/CITEDiscord-Net)](https://api.reuse.software/info/github.com/Runtime-Slayers/CITEDiscord-Net)
+[![codecov](https://codecov.io/gh/Runtime-Slayers/CITEDiscord-Net/graph/badge.svg)](https://codecov.io/gh/Runtime-Slayers/CITEDiscord-Net)
+[![Ruff](https://img.shields.io/endpoint?url=https://raw.githubusercontent.com/astral-sh/ruff/main/assets/badge/v2.json)](https://github.com/astral-sh/ruff)
+<!-- ZENODO_DOI_BADGE -->
+<!-- SWHID_BADGE -->
+<!-- RRID_BADGE -->
+<!-- BIOTOOLS_BADGE -->
+<!-- OSF_BADGE -->
+<!-- OPENSSF_BEST_PRACTICES_BADGE -->
+<!-- READTHEDOCS_BADGE -->
+<!-- PREPRINT_OR_JOSS_BADGE -->
+<!-- STANDARDS_BADGES_END -->
+
 git clone https://github.com/Runtime-Slayers/CITEDiscord-Net.git
 cd CITEDiscord-Net
 

@@ -1,0 +1,39 @@
+{
+  "@context": "https://doi.org/10.5063/schema/codemeta-2.0",
+  "@type": "SoftwareSourceCode",
+  "name": "Clone the repository",
+  "description": "A Hybrid Deep-Generative Framework Integrating Cross-Modal Attention, MoG Priors, Contrastive Alignment, and Graph Attention Networks for RNA-Protein Discordance Discovery in CITE-seq Data",
+  "codeRepository": "https://github.com/Runtime-Slayers/CITEDiscord-Net",
+  "issueTracker": "https://github.com/Runtime-Slayers/CITEDiscord-Net/issues",
+  "version": "1.0.0",
+  "dateModified": "2026-12-22",
+  "dateCreated": "2026-12-22",
+  "author": [
+    {
+      "@type": "Person",
+      "@id": "https://orcid.org/0009-0006-4010-050X",
+      "givenName": "Saran",
+      "familyName": "Boddu",
+      "affiliation": {
+        "@type": "Organization",
+        "name": "Amrita School of Artificial Intelligence, Amrita Vishwa Vidyapeetham, Coimbatore"
+      }
+    },
+    {
+      "@type": "Person",
+      "name": "Runtime-Slayers"
+    }
+  ],
+  "license": "https://spdx.org/licenses/MIT",
+  "programmingLanguage": "Python",
+  "keywords": [
+    "CITE-seq",
+    "single-cell",
+    "multi-omics",
+    "variational-autoencoder",
+    "cross-modal-attention",
+    "graph-attention-network",
+    "discordance-analysis",
+    "protein-language-model"
+  ]
+}
